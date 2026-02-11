@@ -121,7 +121,7 @@ Project developed collaboratively as part of **CSC 510 — Software Engineering 
 |---------|----------------|-------------------|
 | **Taylor J. Brown** | [@TaylorBrown96](https://github.com/TaylorBrown96) | Led user authentication and preference management. Implemented menu tagging (allergens, cuisine types) and PDF receipt generation. Integrated JS calendar template for scheduling. Contributed to backend expansion and system testing. |
 | **Kunal Jindal** | [@devkunal2002](https://github.com/devkunal2002) | Designed and automated documentation pipeline using `pdoc`. Authored Installation Guide and main README. Set up CI/CD workflows, repository structure, and code quality badging. Contributed to backend testing and verification. |
-| **Ashritha Bugada** | — | Developed restaurant search, menu browsing, and ordering flow. Designed dynamic menu templates and integrated frontend-backend routes for order placement. Assisted with usability testing and validation. |
+| **Ashritha Bugada** | [@ashu8034](https://github.com/ashu8034) | Developed restaurant search, menu browsing, and ordering flow. Designed dynamic menu templates and integrated frontend-backend routes for order placement. Assisted with usability testing and validation. |
 | **Daniel Dong** | — | Implemented backend for calendar scheduling and integrated LLM module for personalized recommendations. Supported expansion of core Flask app and contributed to end-to-end feature debugging. |
 
 ---
